@@ -1,0 +1,1 @@
+[This](https://docs.google.com/document/d/1gZ7OsttAASVuF_KDj3sIUZxcDovuDWaEROZGoIinszk/edit?usp=sharing) is the Google Doc.
